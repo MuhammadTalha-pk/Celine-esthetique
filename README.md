@@ -153,6 +153,11 @@ This module was developed as my individual contribution to the Celine Esthetique
 
 The complete platform was a collaborative team project. This repository contains only the AI Nail Design Generator work completed by me.
 
+### Full Team Project
+
+- **TechNexus-VU Organization:** [github.com/TechNexus-VU](https://github.com/TechNexus-VU)
+- **Complete Celine Esthetique Repository:** [TechNexus-VU/celine-esthetique](https://github.com/TechNexus-VU/celine-esthetique)
+
 ## Developer
 
 **Muhammad Talha**
